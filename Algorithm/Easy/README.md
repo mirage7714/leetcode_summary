@@ -672,3 +672,4 @@
   * -[x] (完成日期: 2026/11/23) <a href="./4116/Assign_Umbrella_on_Rainy_Days.ipynb">4116. Assign Umbrella on Rainy Days </a> (#Array, #Simulation )  
   * -[x] (完成日期: 2026/11/23) <a href="./4120/Count_Dominant_Elements.ipynb">4120. Count Dominant Elements </a> (#Array )  
   * -[x] (完成日期: 2026/11/30) <a href="./4125/Find_the_Mirror_Exception.ipynb">4125. Find the Mirror Exception </a> (#Array )  
+  * -[x] (完成日期: 2026/1@/07) <a href="./4134/K-Step_Array_Simulation.ipynb">4134. K-Step Array Simulation </a> (#Array )  
