@@ -603,3 +603,4 @@
   * -[x] (完成日期: 2026/11/23) <a href="./4117/Minimum_Range_After_Sum_Operations.ipynb">4117. Minimum Range After Sum Operations </a> (#Math )  
   * -[x] (完成日期: 2026/12/02) <a href="./4126/Count_Valid_K-Distance_Strings.ipynb">4126. Count Valid K-Distance Strings </a> (#Math )  
   * -[x] (完成日期: 2026/12/08) <a href="./4130/Time_Needed_to_Receive_Candy.ipynb">4130. Time Needed to Receive Candy </a> (#Math )  
+  * -[x] (完成日期: 2026/12/15) <a href="./4131/Decrypt_the_Message.ipynb">4131. Decrypt the Message </a> (#String )  
