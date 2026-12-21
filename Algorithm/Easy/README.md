@@ -674,3 +674,4 @@
   * -[x] (完成日期: 2026/11/30) <a href="./4125/Find_the_Mirror_Exception.ipynb">4125. Find the Mirror Exception </a> (#Array )  
   * -[x] (完成日期: 2026/12/07) <a href="./4134/K-Step_Array_Simulation.ipynb">4134. K-Step Array Simulation </a> (#Array )  
   * -[x] (完成日期: 2026/12/16) <a href="./4139/Longest_Subsequence_With_Prime_Differences_I.ipynb">4139. Longest Subsequence With Prime Differences I </a> (#Array )  
+  * -[x] (完成日期: 2026/12/21) <a href="./4144/Sum_of_Subarray_Extremum_Ratios_I.ipynb">4144. Sum of Subarray Extremum Ratios I </a> (#Array )  
