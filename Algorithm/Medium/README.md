@@ -605,3 +605,4 @@
   * -[x] (完成日期: 2026/12/08) <a href="./4130/Time_Needed_to_Receive_Candy.ipynb">4130. Time Needed to Receive Candy </a> (#Math )  
   * -[x] (完成日期: 2026/12/15) <a href="./4131/Decrypt_the_Message.ipynb">4131. Decrypt the Message </a> (#String )  
   * -[x] (完成日期: 2026/12/21) <a href="./4145/Count_Subarrays_With_Exactly_Two_Equal_Endpoints.ipynb">4145. Count Subarrays With Exactly Two Equal Endpoints </a> (#Array, #HashMap )  
+  * -[x] (完成日期: 2026/12/22) <a href="./4149/Sum_of_Subarray_Extremum_Ratios_III.ipynb">4149. Sum of Subarray Extremum Ratios III </a> (#Array, #HashMap )  
